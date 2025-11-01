@@ -1,0 +1,287 @@
+<!-- Somali Community Centre of P.E.I. - Updated -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Somali Community Centre of P.E.I.</title>
+
+<style>
+  :root {
+    --primary: #0054a6;
+    --secondary: #ffaa00;
+    --bg: #f5f7fa;
+    --text: #222;
+    --white: #fff;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    scroll-behavior: smooth;
+  }
+
+  header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  nav {
+    background: var(--secondary);
+    padding: 1rem;
+    text-align: center;
+  }
+  nav a {
+    color: var(--white);
+    margin: 0 1rem;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    background: var(--white);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 2rem;
+  }
+
+  h2 {
+    color: var(--primary);
+    border-left: 5px solid var(--secondary);
+    padding-left: .5rem;
+  }
+
+  .btn {
+    background: var(--primary);
+    color: var(--white);
+    padding: .7rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+  }
+
+  form {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  input, textarea, select {
+    padding: .7rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+
+  footer {
+    text-align: center;
+    background: var(--primary);
+    color: var(--white);
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+
+  .lang-switch {
+    margin-top: 1rem;
+  }
+  .lang-switch button {
+    margin: 0 .5rem;
+    padding: .5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: var(--secondary);
+    color: var(--white);
+    font-weight: bold;
+  }
+
+  /* Registration Form Style */
+  .registration-form {
+    max-width: 700px;
+    margin: 3rem auto;
+    background: #fdfdfd;
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border: 1px solid #e6e6e6;
+  }
+
+  .registration-form label {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #333;
+  }
+
+  .registration-form input,
+  .registration-form textarea,
+  .registration-form select {
+    padding: 0.9rem;
+    border: 1px solid #bfc7d1;
+    border-radius: 10px;
+    font-size: 1rem;
+    width: 100%;
+    transition: all 0.25s ease;
+    outline: none;
+  }
+
+  .registration-form button,
+  .registration-form input[type=submit] {
+    background: linear-gradient(135deg,#0077ff,#0051ff);
+    color: #fff;
+    border: none;
+    padding: 0.9rem 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.05rem;
+    font-weight: 700;
+    transition: 0.25s;
+  }
+
+  .registration-form button:hover,
+  .registration-form input[type=submit]:hover {
+    background: #005fcc;
+  }
+
+  /* Dark mode */
+  body.dark-mode {
+    background: #111;
+    color: #eee;
+  }
+</style>
+</head>
+<body>
+
+<header>
+
+  <!-- ✅ FIXED LOGO -->
+  <img src="images/logo.png"
+       alt="Somali Community Centre Logo"
+       style="max-height:90px; display:block; margin:auto;" />
+
+  <h1 data-en="Somali Community Centre of P.E.I."
+      data-so="Xarunta Bulshada Soomaalida ee P.E.I.">
+      Somali Community Centre of P.E.I.
+  </h1>
+
+  <p data-en="Helping Somali newcomers thrive within Prince Edward Island."
+     data-so="Ka caawinta Soomaalida cusub inay ka hirgalaan jasiiradda P.E.I.">
+     Helping Somali newcomers thrive within Prince Edward Island.
+  </p>
+
+  <div class="lang-switch">
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('so')">Somali</button>
+  </div>
+</header>
+
+
+<nav>
+  <a href="#about" data-en="About" data-so="Nagu Saabsan">About</a>
+  <a href="#services" data-en="Services" data-so="Adeegyada">Services</a>
+  <a href="#register" data-en="Register" data-so="Isdiiwaangeli">Register</a>
+  <a href="#contact" data-en="Contact" data-so="Nala Soo Xiriir">Contact</a>
+</nav>
+
+
+<section id="about" class="container">
+  <h2 data-en="About Us" data-so="Nagu Saabsan">About Us</h2>
+  <p data-en="We support Somali refugees and newcomers through guidance and community services."
+     data-so="Waxaan taageernaa qaxootiga iyo Soomaalida cusub anagoo u fidinayna talo iyo adeegyo bulsho.">
+    We support Somali refugees and newcomers through guidance and community services.
+  </p>
+</section>
+
+
+<section id="services" class="container">
+  <h2 data-en="Our Services" data-so="Adeegyada Aan Bixino">Our Services</h2>
+  <ul>
+    <li data-en="Language & employment support" data-so="Taageerada luqadda & shaqo helista">Language & employment support</li>
+    <li data-en="Healthcare & appointments" data-so="Daryeel caafimaad & ballamaha">Healthcare & appointments</li>
+    <li data-en="Housing & utilities help" data-so="Guriyeynta & caawinta adeegyada">Housing & utilities help</li>
+    <li data-en="Education guidance" data-so="Taageerada waxbarashada">Education guidance</li>
+    <li data-en="Youth & family programs" data-so="Barnaamijyada dhalinyarada & qoysaska">Youth & family programs</li>
+  </ul>
+</section>
+
+
+<section id="register" class="container">
+  <h2 data-en="Community Registration Form" data-so="Foomka Isdiiwaan Gelinta Bulshada">Community Registration Form</h2>
+
+  <form class="registration-form">
+    
+    <input type="text" name="website" style="display:none">
+
+    <input type="text" placeholder="Full Name / Magaca" required />
+    <input type="email" placeholder="Email" required />
+    <input type="text" placeholder="Phone / Tell" required />
+
+    <select>
+      <option data-en="Newcomer" data-so="Qof cusub">Newcomer</option>
+      <option data-en="Volunteer" data-so="Mutadawici">Volunteer</option>
+    </select>
+
+    <textarea placeholder="Message / Fariin" rows="4"></textarea>
+
+    <input type="text" placeholder="Address / City" />
+    <input type="text" placeholder="Country of Origin" />
+    <input type="number" placeholder="Year Arrived" />
+    <input type="number" placeholder="Family Size" />
+    <textarea placeholder="Notes"></textarea>
+
+    <button class="btn" type="submit" data-en="Submit" data-so="Gudbi">Submit</button>
+
+  </form>
+</section>
+
+
+<section id="contact" class="container">
+  <h2 data-en="Contact Us" data-so="Nala Soo Xiriir">Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Name / Magac" required />
+    <input type="email" placeholder="Email" required />
+    <textarea placeholder="Message / Fariin" rows="4" required></textarea>
+    <button class="btn" type="submit" data-en="Send" data-so="Dir">Send</button>
+  </form>
+</section>
+
+
+<section id="events" class="container">
+  <h2 data-en="Events" data-so="Dhacdooyinka">Events</h2>
+  <iframe
+    src="https://calendar.google.com/calendar/embed?ctz=America/Halifax"
+    style="border:0" width="100%" height="600" frameborder="0" scrolling="no">
+  </iframe>
+</section>
+
+
+<section id="donate" class="container">
+  <h2>Support Our Community</h2>
+  <p>Your donation helps support programs, youth initiatives, and events.</p>
+  <p><strong>E-Transfer Email:</strong> abab0913@cloud.edu.pe.ca</p>
+</section>
+
+
+<footer>
+  <p data-en="© 2025 Somali Community Centre of P.E.I."
+     data-so="© 2025 Xarunta Bulshada Soomaalida ee P.E.I.">
+    © 2025 Somali Community Centre of P.E.I.
+  </p>
+</footer>
+
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.textContent = el.getAttribute(`data-${lang}`);
+  });
+}
+</script>
+
+</body>
+</html>
